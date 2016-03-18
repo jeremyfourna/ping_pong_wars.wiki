@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/dexterneo/ping_pong_wars/wiki/Home-section)
 * [Championships](https://github.com/dexterneo/ping_pong_wars/wiki/Championships-Section)
+ * [New Championship](https://github.com/dexterneo/ping_pong_wars/wiki/New-Championship-Section)
  * Championship detail
 * Game detail
 * My Account
