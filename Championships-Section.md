@@ -2,11 +2,23 @@
 
 This section of the app is based upon the following scripts/file/template :
 
-* [`client/templates/components/championships/championshipsWrapper.jade`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/championshipsWrapper.jade) that calls the `ChampionshipsComponent` component. This file is only needed for the routing.
-* [`client/templates/components/championships/championships.jade`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/championships.jade) that house the `jade` template for the `ChampionshipsComponent` component.
-* [`client/templates/components/championships/championships.js`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/championships.js) that house the `js` for the `ChampionshipsComponent` component.
-* [`client/templates/components/championships/createChampionship/createChampionship.jade`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/createChampionship/createChampionship.jade) that house the `jade` template used to create a new championship.
-* [`client/templates/components/championships/createChampionship/createChampionship.js`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/createChampionship/createChampionship.js) that house the `js` code used to create a new championship.
+* [`client/templates/components/championships/championshipsWrapper.jade`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/championshipsWrapper.jade)
+ * That calls the `ChampionshipsComponent` component.
+ * This file is only needed for the routing.
+* [`client/templates/components/championships/championships.jade`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/championships.jade)
+ * That house the `jade` template for the `ChampionshipsComponent` component.
+* [`client/templates/components/championships/championships.js`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/championships.js)
+ * That house the `js` for the `ChampionshipsComponent` component.
+
+#### Create a new championship page
+
+This sub section of the app is based upon the following scripts/file/template :
+
+* [`client/templates/components/championships/createChampionship/createChampionship.jade`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/createChampionship/createChampionship.jade)
+ * That house the `jade` template used to create a new championship.
+* [`client/templates/components/championships/createChampionship/createChampionship.js`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/components/championships/createChampionship/createChampionship.js)
+ * That house the `js` code used to create a new championship.
+ * The component use the [`createChampionship`](https://github.com/dexterneo/ping_pong_wars/wiki/createChampionship-Method) method to add a new championship in the database.
 
 ### Routing
 
