@@ -12,6 +12,7 @@ PPW score all the games based on the [Chess ELO method](https://en.wikipedia.org
 * We try to always code javascript in [ES6](http://es6-features.org) mode.
 * We use [Stylus](http://stylus-lang.com/) for the css preprocessing.
 * We use [iron router](http://iron-meteor.github.io/iron-router) for the routing part.
+* We use for our components [Blaze components](https://github.com/peerlibrary/meteor-blaze-components)
 
 
 
