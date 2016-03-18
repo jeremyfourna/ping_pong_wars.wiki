@@ -6,5 +6,13 @@ PPW score all the games based on the [Chess ELO method](https://en.wikipedia.org
 
 ### Index in the sidebar →
 
+### Resources
+
+* We use [Jade](http://jade-lang.com/) for the html template.
+* We try to always code javascript in [ES6](http://es6-features.org) mode.
+* We use [Stylus](http://stylus-lang.com/) for the css preprocessing.
+
+
+
 
 
