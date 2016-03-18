@@ -5,3 +5,10 @@
  * Championship detail
 * Game detail
 * My Account
+
+### Collections schema
+
+### Collections methods
+
+* [createChampionship](https://github.com/dexterneo/ping_pong_wars/wiki/createChampionship-Method)
+
