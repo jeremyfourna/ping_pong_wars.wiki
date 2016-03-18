@@ -15,5 +15,5 @@ Router.route('/', {
 });
 ```
 
-name : It's the jade name of the template
+name : It's the `jade` name of the template
 
