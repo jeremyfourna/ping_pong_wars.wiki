@@ -5,7 +5,7 @@ This section of the app is based upon the following scripts/file/template :
 * [`client/templates/home.jade`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/home.jade) that house the `jade` template.
 * [`client/templates/home.js`](https://github.com/dexterneo/ping_pong_wars/blob/master/client/templates/home.js) that house the `js` code.
 
-### Route conf
+### Routing
 
 [`lib/router.js`](https://github.com/dexterneo/ping_pong_wars/blob/master/lib/router.js#L9)
 
