@@ -2,6 +2,8 @@
 
 #### If you don't have Node.js installed
 
+##### Ubuntu or Debian
+
 1. `curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -`
 2. `sudo apt-get install -y nodejs`
 
