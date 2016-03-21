@@ -12,8 +12,7 @@
 Run the following commands on your terminal : 
 
 1. `curl https://install.meteor.com/ | sh`
-2. `npm install -g gagarin`
-3. `npm install -g eslint`
+2. `npm install -g eslint`
 4. Uncomment the file `server/dumbData.js`
 5. `meteor`
 
